@@ -1,7 +1,7 @@
 {
  "strategy": "scalp_momentum_v4",
- "ts": "2026-11-28 16:59:35 -05",
- "t": 1795903175.7014775,
+ "ts": "2026-11-28 17:04:40 -05",
+ "t": 1795903480.878598,
  "pid": 2432,
  "equity": 25.0,
  "cash": 25.0,
@@ -12,22 +12,22 @@
  "entries_24h": 0,
  "completed_24h": 0,
  "win_rate_24h": null,
- "last_scan_completed": "2026-11-28 16:59:15 -05",
- "scan_age_s": 20.2,
+ "last_scan_completed": "2026-11-28 17:04:15 -05",
+ "scan_age_s": 25.0,
  "last_scan_universe": [
   "BTC",
   "ETH",
   "HYPE",
   "ZEC",
   "XMR",
-  "WLFI",
-  "SOL"
+  "SOL",
+  "WLFI"
  ],
  "day_losses": 0,
  "halted": false,
  "entry_hours": "24/7",
  "reserved_initial_margin": 0,
  "positions": [],
- "last_scan_bar_utc": "2026-11-28T21:59:00+00:00",
+ "last_scan_bar_utc": "2026-11-28T22:04:00+00:00",
  "status": "ok"
 }
