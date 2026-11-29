@@ -13883,3 +13883,8 @@
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1795958470.634, "ts": "2026-11-29 08:21:10 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "XMR"]}
 {"candidates": [["SOL", 0.92]], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1795958530.707, "ts": "2026-11-29 08:22:10 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "XMR"]}
 {"candidates": [["BTC", 11.96], ["ETH", 12.02], ["HYPE", 7.52], ["ZEC", 6.46], ["SOL", 11.1]], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1795958590.889, "ts": "2026-11-29 08:23:10 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "XMR"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1795958651.752, "ts": "2026-11-29 08:24:11 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "XMR"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1795958711.776, "ts": "2026-11-29 08:25:11 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "XMR"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1795958771.8, "ts": "2026-11-29 08:26:11 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "XMR"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1795958831.833, "ts": "2026-11-29 08:27:11 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "XMR"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1795958891.911, "ts": "2026-11-29 08:28:11 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "XMR"]}
