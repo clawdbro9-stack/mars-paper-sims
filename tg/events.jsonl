@@ -14597,3 +14597,8 @@
 {"time": "2026-11-29T06:16:06.765400-05:00", "kind": "start", "rules": {"experimental": true, "bankroll": 25, "bet_total_cost": 6, "reserve": 7, "max_positions": 3, "max_coin_cumulative": 9, "initial_stop": 0.5, "first_partial_at": 1.5, "first_fraction": 0.3333333333333333, "trail": 0.2, "recover_at": 2, "second_at": 3, "second_fraction": 0.2, "significant_runner_value": 6, "significant_fraction": 0.5, "preview_seconds": 60, "new_monitor_seconds": 15, "mature_monitor_seconds": 60, "mature_after_seconds": 3600, "fee": 0.003, "slippage": 0.01, "gas_usd": 0.01, "min_liquidity": 100000, "min_volume24": 10000, "max_top1": 0.1, "max_top10": 0.4, "max_quote_age_seconds": 30, "max_new_post_age_seconds": 120, "adds_enabled": false, "all_in_enabled": false, "global_loss_limit": null}, "version": 4}
 {"time": "2026-11-29T06:16:07.561794-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9837}
 {"time": "2026-11-29T06:17:08.895506-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9837}
+{"time": "2026-11-29T06:18:09.710847-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9837}
+{"time": "2026-11-29T06:19:10.545630-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9837}
+{"time": "2026-11-29T06:20:11.331026-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9837}
+{"time": "2026-11-29T06:21:12.118786-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9837}
+{"time": "2026-11-29T06:22:13.343217-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9837}
