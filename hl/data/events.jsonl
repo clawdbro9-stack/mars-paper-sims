@@ -14448,3 +14448,4 @@
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796001970.1, "ts": "2026-11-29 20:26:10 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "XMR"]}
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796002030.125, "ts": "2026-11-29 20:27:10 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "XMR"]}
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796002090.147, "ts": "2026-11-29 20:28:10 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "XMR"]}
+{"event": "stop", "pid": 2477, "t": 1796002145.167, "ts": "2026-11-29 20:29:05 -05"}

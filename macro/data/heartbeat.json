@@ -14,10 +14,10 @@
  "realized": 0.0,
  "status": "ok",
  "strategy": "macro_social_arb_v1",
- "t": 1796002084.5972433,
+ "t": 1796002144.599762,
  "target_3x": 75.0,
  "target_equity": 50.0,
  "trades": 0,
- "ts": "2026-11-29 20:28:04 -05",
+ "ts": "2026-11-29 20:29:04 -05",
  "wins": 0
 }
