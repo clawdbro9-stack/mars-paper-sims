@@ -11,7 +11,7 @@
  "halted": false,
  "last_loss_t": null,
  "last_scan_candle": {},
- "last_scan_completed": 1796100254.4161034,
+ "last_scan_completed": 1796100554.5472453,
  "last_scan_universe": [
   "BTC",
   "ETH",
@@ -41,18 +41,18 @@
  },
  "scalp_last_candle": {
   "ASTER": 1794863039999,
-  "BTC": 1796100239999,
-  "ETH": 1796100239999,
-  "HYPE": 1796100239999,
+  "BTC": 1796100539999,
+  "ETH": 1796100539999,
+  "HYPE": 1796100539999,
   "LIT": 1794956639999,
   "NEAR": 1795720079999,
   "PUMP": 1794711839999,
-  "SOL": 1796100239999,
+  "SOL": 1796100539999,
   "VVV": 1795747739999,
   "WLFI": 1795923779999,
-  "XMR": 1796100239999,
+  "XMR": 1796100539999,
   "XRP": 1795683839999,
-  "ZEC": 1796100239999
+  "ZEC": 1796100539999
  },
  "seen_signals": [],
  "strategy": "scalp_momentum_v4",
