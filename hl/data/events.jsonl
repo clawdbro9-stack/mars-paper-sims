@@ -15843,3 +15843,4 @@
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796151432.868, "ts": "2026-12-01 13:57:12 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP"]}
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796151492.891, "ts": "2026-12-01 13:58:12 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP"]}
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796151552.914, "ts": "2026-12-01 13:59:12 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP"]}
+{"event": "stop", "pid": 2416, "t": 1796151592.928, "ts": "2026-12-01 13:59:52 -05"}
