@@ -15712,3 +15712,8 @@
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 5, "t": 1796143633.99, "ts": "2026-12-01 11:47:13 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL"]}
 {"candle_close_ms": 1796143679999, "coin": "TRUMP", "event": "baseline", "note": "startup candle never traded", "t": 1796143694.013, "ts": "2026-12-01 11:48:14 -05"}
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796143694.013, "ts": "2026-12-01 11:48:14 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP"]}
+{"candidates": [["TRUMP", 3.1]], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796143754.035, "ts": "2026-12-01 11:49:14 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP"]}
+{"candidates": [["TRUMP", 3.41]], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796143814.273, "ts": "2026-12-01 11:50:14 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796143874.455, "ts": "2026-12-01 11:51:14 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796143934.477, "ts": "2026-12-01 11:52:14 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 6, "t": 1796143994.5, "ts": "2026-12-01 11:53:14 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP"]}
