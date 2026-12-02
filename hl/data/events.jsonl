@@ -15898,3 +15898,8 @@
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 7, "t": 1796216058.448, "ts": "2026-12-02 07:54:18 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP", "NEAR"]}
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 7, "t": 1796216113.48, "ts": "2026-12-02 07:55:13 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP", "NEAR"]}
 {"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 7, "t": 1796216173.5, "ts": "2026-12-02 07:56:13 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP", "NEAR"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 7, "t": 1796216233.519, "ts": "2026-12-02 07:57:13 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP", "NEAR"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 7, "t": 1796216293.539, "ts": "2026-12-02 07:58:13 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP", "NEAR"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 7, "t": 1796216353.558, "ts": "2026-12-02 07:59:13 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP", "NEAR"]}
+{"candidates": [], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 7, "t": 1796216418.591, "ts": "2026-12-02 08:00:18 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP", "NEAR"]}
+{"candidates": [["BTC", 4.55], ["ETH", 3.95], ["SOL", 3.61]], "entries_24h": 0, "equity": 25.0, "event": "scan", "n": 7, "t": 1796216478.611, "ts": "2026-12-02 08:01:18 -05", "universe": ["BTC", "ETH", "HYPE", "ZEC", "SOL", "TRUMP", "NEAR"]}
