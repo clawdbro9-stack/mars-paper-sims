@@ -16941,3 +16941,10 @@
 {"time": "2026-12-02T11:46:55.295174-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9841}
 {"time": "2026-12-02T11:47:55.990401-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9841}
 {"time": "2026-12-02T11:48:56.734639-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9841}
+{"time": "2026-12-02T11:49:57.905172-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9841}
+{"time": "2026-12-02T11:50:58.601991-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9841}
+{"time": "2026-12-02T11:51:59.287204-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9841}
+{"time": "2026-12-02T11:52:59.980578-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9842}
+{"time": "2026-12-02T11:52:59.980759-05:00", "kind": "new_post_classified", "id": 9842, "fields": {"kind": "observe", "mints": [], "tickers": [], "negated": false, "recap": false, "pairs": []}, "evidence": {"id": 9842, "timestamp": "2026-12-02T16:52:19+00:00", "text": "   \ud83d\udca7    Rainbet is the #1 Non-KYC crypto casino & sportsbook with instant withdrawals!   Use our affiliate link or code:  20boosts   For 20% rakeback boost & more!    \u26a1\ufe0f      \ud83d\udca7     rainbet.com   $25,000 Daily Race $100,000 Weekly Race $1 MILLION dollars Monthly Race $20,000 Weekly Raffle  And many more live prize pools  @rainbetcom ", "reply_to": null, "reply_text": "", "links": [], "fingerprint": "f35af1148badb2c4a5b08e9d8cc2ed3bc81d4ac8a60a0a18e073d5b2283eeab0", "edited": false, "media_flags": {"photo": false, "video": false, "unsupported": true}}, "age_seconds": 40.30961871147156, "fresh_entry_eligible": true}
+{"time": "2026-12-02T11:52:59.981331-05:00", "kind": "skip_or_pending_link", "id": 9842, "reason": "no_unambiguous_fresh_whitelisted_action"}
+{"time": "2026-12-02T11:54:00.895225-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9842}
