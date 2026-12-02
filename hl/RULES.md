@@ -86,3 +86,6 @@ Local JSONL alerts only. Supervisor is not reboot-persistent.
   Evidence: 545 scans, 17 raw breakout candidates listed across scans, none passed the entry gates; skip reasons still not committed, so no evidence supports loosening any gate. No error events.
   Uptime gaps in committed scans: 11:35-18:50 (30 Nov) and 00:35-08:14 Bogota (gaps between scheduled Actions runs). Latest run 46654260309 alive, heartbeat 10:42 Bogota.
 
+- 02 Dec 2026 10:45 Bogota: 0 trades in 24h, 0W/0L, P&L $0.00, equity $25.00. No losses to target, so v4 kept unchanged (no version bump).
+  Evidence: 413 scans, 13 raw breakout candidates listed across scans, none passed the entry gates; skip reasons still not committed, so no evidence supports loosening any gate. No error events.
+  Uptime gap in committed scans: 13:59 (1 Dec)-07:05 Bogota (17h, no scheduled Actions run between 46654260309 and 46877539668). Latest run 46877539668 alive, heartbeat 10:38 Bogota.
