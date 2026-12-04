@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-04T08:11:51.011959-05:00",
+  "time": "2026-12-04T08:16:48.842186-05:00",
   "pid": 2238,
   "mode": "forward_paper_only",
   "cash": 25.0,
@@ -9,7 +9,7 @@
   "positions": 0,
   "seen": 63,
   "preview_ok": true,
-  "last_preview": 1796389910.4032812,
+  "last_preview": 1796390153.821082,
   "probe": {
     "time": "2026-12-04T08:11:51.011113-05:00",
     "market": {
