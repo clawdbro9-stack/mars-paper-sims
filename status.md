@@ -1,8 +1,8 @@
 # mars paper sims (PAPER only)
-updated: 2026-12-04 17:08:17 -05 · runner: state sync · [run](https://github.com/clawdbro9-stack/mars-paper-sims/actions/runs/47388404675)
+updated: 2026-12-04 17:13:19 -05 · runner: state sync · [run](https://github.com/clawdbro9-stack/mars-paper-sims/actions/runs/47388404675)
 
 | sim | alive | equity | trades | last beat |
 |---|---|---|---|---|
-| hyperliquid scalp_momentum_v4 | True | $24.86424 | 1 (0W/1L) | 2026-12-04 17:08:16 -05 (scan 2026-12-04 17:08:16 -05) |
-| tg mrpunk v4 | True | $25.0 | 0 entries, 0 open | 2026-12-04T17:08:13.003652-05:00 |
-| macro macro_social_arb_v1 | True | $25.0 | 0 (0W/0L), 0 open | 2026-12-04 17:08:13 -05 (preview 2026-12-04 17:08:13 -05, ok=True) |
+| hyperliquid scalp_momentum_v4 | True | $24.86424 | 1 (0W/1L) | 2026-12-04 17:13:16 -05 (scan 2026-12-04 17:13:16 -05) |
+| tg mrpunk v4 | True | $25.0 | 0 entries, 0 open | 2026-12-04T17:13:17.060653-05:00 |
+| macro macro_social_arb_v1 | True | $25.0 | 0 (0W/0L), 0 open | 2026-12-04 17:12:54 -05 (preview 2026-12-04 17:12:54 -05, ok=True) |
