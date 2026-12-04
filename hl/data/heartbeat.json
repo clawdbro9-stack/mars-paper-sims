@@ -1,7 +1,7 @@
 {
  "strategy": "scalp_momentum_v4",
- "ts": "2026-12-04 06:51:12 -05",
- "t": 1796385072.0752847,
+ "ts": "2026-12-04 06:56:12 -05",
+ "t": 1796385372.2429497,
  "pid": 2236,
  "equity": 25.0,
  "cash": 25.0,
@@ -12,7 +12,7 @@
  "entries_24h": 0,
  "completed_24h": 0,
  "win_rate_24h": null,
- "last_scan_completed": "2026-12-04 06:50:17 -05",
+ "last_scan_completed": "2026-12-04 06:55:17 -05",
  "scan_age_s": 55.0,
  "last_scan_universe": [
   "BTC",
@@ -29,6 +29,6 @@
  "entry_hours": "24/7",
  "reserved_initial_margin": 0,
  "positions": [],
- "last_scan_bar_utc": "2026-12-04T11:51:00+00:00",
+ "last_scan_bar_utc": "2026-12-04T11:56:00+00:00",
  "status": "ok"
 }
