@@ -17472,3 +17472,10 @@
 {"time": "2026-12-04T05:47:49.559835-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9844}
 {"time": "2026-12-04T05:48:50.269383-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9844}
 {"time": "2026-12-04T05:49:50.983872-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9844}
+{"time": "2026-12-04T05:50:52.110004-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9845}
+{"time": "2026-12-04T05:50:52.110817-05:00", "kind": "new_post_classified", "id": 9845, "fields": {"kind": "observe", "mints": [], "tickers": [], "negated": false, "recap": false, "pairs": []}, "evidence": {"id": 9845, "timestamp": "2026-12-04T10:49:41+00:00", "text": "Gm bros", "reply_to": null, "reply_text": "", "links": [], "fingerprint": "9f7cff56aab6b2d55510d1e31e5d894fb990c016bdceb834708d44b72d2fb289", "edited": false, "media_flags": {"photo": false, "video": false, "unsupported": false}}, "age_seconds": 70.41545486450195, "fresh_entry_eligible": true}
+{"time": "2026-12-04T05:50:52.111532-05:00", "kind": "skip_or_pending_link", "id": 9845, "reason": "no_unambiguous_fresh_whitelisted_action"}
+{"time": "2026-12-04T05:51:52.809483-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9845}
+{"time": "2026-12-04T05:52:53.552620-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9845}
+{"time": "2026-12-04T05:53:54.238479-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9845}
+{"time": "2026-12-04T05:54:54.932119-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9845}
