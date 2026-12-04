@@ -3,8 +3,8 @@
  "cash": 25.0,
  "equity": 25.0,
  "halted": false,
- "last_new_post": "2026-12-04T15:20:34+00:00",
- "last_preview": "2026-12-04 15:37:04 -05",
+ "last_new_post": "2026-12-04T15:31:26+00:00",
+ "last_preview": "2026-12-04 15:41:27 -05",
  "losses": 0,
  "n_positions": 0,
  "pid": 5075,
@@ -14,10 +14,10 @@
  "realized": 0.0,
  "status": "ok",
  "strategy": "macro_social_arb_v1",
- "t": 1796416624.832828,
+ "t": 1796416887.6224828,
  "target_3x": 75.0,
  "target_equity": 50.0,
  "trades": 0,
- "ts": "2026-12-04 15:37:04 -05",
+ "ts": "2026-12-04 15:41:27 -05",
  "wins": 0
 }
