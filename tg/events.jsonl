@@ -17799,3 +17799,8 @@
 {"time": "2026-12-04T14:15:44.659759-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9846}
 {"time": "2026-12-04T14:15:44.660983-05:00", "kind": "new_post_classified", "id": 9846, "fields": {"kind": "observe", "mints": [], "tickers": [], "negated": false, "recap": false, "pairs": []}, "evidence": {"id": 9846, "timestamp": "2026-12-04T19:14:59+00:00", "text": "Bitcoin $48,900", "reply_to": null, "reply_text": "", "links": [], "fingerprint": "057adc026129bf51ec567eae1e6f43e49c79b9fe1c71e9fa1768921cc9909cd7", "edited": false, "media_flags": {"photo": false, "video": false, "unsupported": false}}, "age_seconds": 44.983755350112915, "fresh_entry_eligible": true}
 {"time": "2026-12-04T14:15:44.664925-05:00", "kind": "skip_or_pending_link", "id": 9846, "reason": "no_unambiguous_fresh_whitelisted_action"}
+{"time": "2026-12-04T14:16:45.910885-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9846}
+{"time": "2026-12-04T14:17:46.620621-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9846}
+{"time": "2026-12-04T14:18:47.326636-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9846}
+{"time": "2026-12-04T14:19:48.029789-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9846}
+{"time": "2026-12-04T14:20:48.805109-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9846}
