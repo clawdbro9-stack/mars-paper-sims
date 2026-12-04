@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-04T15:27:19.240987-05:00",
+  "time": "2026-12-04T15:32:23.316467-05:00",
   "pid": 2234,
   "mode": "forward_paper_only",
   "cash": 25.0,
@@ -9,15 +9,15 @@
   "positions": 0,
   "seen": 64,
   "preview_ok": true,
-  "last_preview": 1796416003.8182058,
+  "last_preview": 1796416307.803647,
   "probe": {
-    "time": "2026-12-04T15:26:44.227866-05:00",
+    "time": "2026-12-04T15:31:48.300848-05:00",
     "market": {
       "price": 0.001352,
-      "liquidity": 193792.17,
-      "volume": 93816.8,
+      "liquidity": 192532.38,
+      "volume": 94443.87,
       "pool": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
-      "observed": 1796416003.9234176,
+      "observed": 1796416308.0202682,
       "freshness": "request-time only; provider quote timestamp unavailable"
     },
     "safety_errors": [],
