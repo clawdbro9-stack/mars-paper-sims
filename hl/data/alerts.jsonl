@@ -2,3 +2,4 @@
 {"ts":"2026-11-15 19:49:54 -05","alert":"BOT_EXIT","rc":1}
 {"ts":"2026-11-15 19:50:25 -05","alert":"BOT_EXIT","rc":1}
 {"alert": "ENTRY", "t": 1796416217.728, "text": "SHORT BTC: closed 1m candle 47732.0 broke prior-5 low 47982.0 on 4.47x vol (>=4x prior20 mean); risk-sized leverage 17.40x (venue max 40x), modeled loss $0.499; still holding beyond level; spread 0.0021%; funding 0.000013/h; strength 1.49 ATR", "ts": "2026-12-04 15:30:17 -05"}
+{"action": "trade_complete", "alert": "EXIT", "coin": "BTC", "entry_fee": 0.0469844252352, "equity": 24.864240064000015, "execution_unverified": [], "funding": 0.0, "id": "BTC-1796416217", "net_pnl": -0.13575993599998296, "peak_r": 0.1135322786274681, "result": "loss", "ret_on_margin": -0.02262665599999716, "slices": 1, "strategy": "scalp_momentum_v4", "t": 1796416348.246, "ts": "2026-12-04 15:32:28 -05"}
