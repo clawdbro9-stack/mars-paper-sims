@@ -18628,3 +18628,10 @@
 {"time": "2026-12-05T07:40:10.955791-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9848}
 {"time": "2026-12-05T07:41:11.741679-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9848}
 {"time": "2026-12-05T07:42:12.527642-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9848}
+{"time": "2026-12-05T07:43:13.795363-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9848}
+{"time": "2026-12-05T07:44:14.612926-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9848}
+{"time": "2026-12-05T07:45:15.392719-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9848}
+{"time": "2026-12-05T07:46:16.208182-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9848}
+{"time": "2026-12-05T07:47:16.991045-05:00", "kind": "preview_delivery", "count": 20, "newest_id": 9849}
+{"time": "2026-12-05T07:47:16.991196-05:00", "kind": "new_post_classified", "id": 9849, "fields": {"kind": "observe", "mints": [], "tickers": [], "negated": false, "recap": false, "pairs": []}, "evidence": {"id": 9849, "timestamp": "2026-12-05T12:47:05+00:00", "text": " https://x.com/mrpunkdoteth/status/2129195769374863554?a=pstM_16rGlm7WsfHDB0&s=46 ", "reply_to": null, "reply_text": "", "links": [], "fingerprint": "b97d79e1fc68f344de4a2fbf98f73ef9a42649949a9f72b0a45929774da0d8fa", "edited": false, "media_flags": {"photo": false, "video": false, "unsupported": false}}, "age_seconds": 11.230448722839355, "fresh_entry_eligible": true}
+{"time": "2026-12-05T07:47:16.991794-05:00", "kind": "skip_or_pending_link", "id": 9849, "reason": "no_unambiguous_fresh_whitelisted_action"}
