@@ -89,3 +89,10 @@ Local JSONL alerts only. Supervisor is not reboot-persistent.
 - 02 Dec 2026 10:45 Bogota: 0 trades in 24h, 0W/0L, P&L $0.00, equity $25.00. No losses to target, so v4 kept unchanged (no version bump).
   Evidence: 413 scans, 13 raw breakout candidates listed across scans, none passed the entry gates; skip reasons still not committed, so no evidence supports loosening any gate. No error events.
   Uptime gap in committed scans: 13:59 (1 Dec)-07:05 Bogota (17h, no scheduled Actions run between 46654260309 and 46877539668). Latest run 46877539668 alive, heartbeat 10:38 Bogota.
+
+- 05 Dec 2026 10:55 Bogota: 1 trade in 24h, 0W/1L, net P&L -$0.14 after fees, equity $24.86. No rule change, v4 kept (no version bump).
+  Trade: BTC short 04 Dec 15:30 Bogota, 17.4x, $104 notional, scratched at 15:32 for -$0.136 net (fees $0.094 of it, price move -$0.042); peak only 0.11R.
+  Cause: whipsaw, no follow-through. Hindsight on HL 1m candles: the 15:31 bar dipped to 47484 (TP 47301 not hit), then the 15:32 bar ran through
+  the 48046 stop and BTC reached 48990 by 15:38. The 2-minute scratch exited at 47914 before that and saved about $0.36 vs the hard $0.50 stop.
+  One trade is not enough evidence to change a gate, and the rule that acted worked as designed. (Reason text says "prior-5" but the code uses the 15-candle lookback; label only.)
+  Uptime: run 47500149504 ended 09:24 Bogota with no run queued behind it, so sim 1 was down from 09:24; re-dispatched sims.yml as run 47538510325. No Dec 3/4 review entries were logged.
